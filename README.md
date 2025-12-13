@@ -64,8 +64,8 @@ combined_score = 0.6 × ml_score + 0.4 × anomaly_score
 
 ## 📊 Dashboard Screenshots & Features
 
-> Screenshots are stored at:
-> `D:\task1\screenshort\`
+> Screenshots are stored inside the repository under the `screenshort/` directory.
+
 
 ---
 
