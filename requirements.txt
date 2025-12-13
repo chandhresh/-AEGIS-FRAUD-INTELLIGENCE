@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+streamlit
+streamlit-autorefresh
+redis
+kafka-python
+tensorflow
+plotly
+psycopg2-binary
+sqlalchemy
